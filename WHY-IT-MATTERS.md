@@ -94,3 +94,19 @@ around any individual.
 
 A reader who hears this section from us first has reason to
 trust the five sections before it.
+
+## 7. The bar, named by its own history
+
+USDT did not leave this protocol because the idea failed. It
+left, on the record, over fees, confirmation latency, and
+exchange crediting times (see
+`findings/2026-12-14-usdt-on-omni.md`). So the revival's success
+condition is not rhetorical; it is a five-item, measurable bar
+(worked in `findings/2026-12-14-structure-and-the-bar.md`):
+**cost** far below the 6.36% average it competes with, at real
+fee levels; **latency** on payment timescales, by layering;
+**usability** equal to the custodial applications; **privacy**
+by default; and **stable value without a freezable centre** —
+the last of these still an open design problem, and described
+as one. A version of this protocol that does not clear that bar
+does not answer §1, whatever else it achieves.

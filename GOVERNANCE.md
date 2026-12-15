@@ -69,6 +69,20 @@ that survival deliberate instead of accidental.
    peers. Disagreements are settled in proposals and code, in
    the open — not in contests over names or history.
 
+## Encoding this — and its current, honest status
+
+These principles are encoded in small, versioned artefacts, not
+in intentions: a governance record and a maintainers record in
+the reference repository, the specification with its test
+vectors, and the public evidence record in the companion
+repository, [why-mastercoin-matters](https://github.com/mastercoin-MSC/why-mastercoin-matters).
+As of December 2026 the evidence record is published and the
+specification suite is in the reference repository; a formal
+`GOVERNANCE.md` / `MAINTAINERS.md` pair in the reference
+repository itself has been discussed and **not yet filed** —
+that gap is recorded here rather than smoothed over, and closing
+it is the next governance step.
+
 ## What this rules out
 
 A foundation with a treasury as the protocol's centre;

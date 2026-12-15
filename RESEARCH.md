@@ -7,7 +7,7 @@ from AI agents; the standard is the same for both.
 ## Questions
 
 ### A. The gap: a frictionless, decentralised medium of exchange
-1. What does moving value cost the world today — card
+1. *(Answered in first pass — `findings/2026-12-14-the-gap-today.md`: 6.36% global average for $200, Q3 2025.)* What does moving value cost the world today — card
    interchange, remittance pricing by corridor (World Bank
    Remittance Prices Worldwide), correspondent-banking time
    and cost?
@@ -19,7 +19,7 @@ from AI agents; the standard is the same for both.
    blacklist in practice — by policy, and by on-chain event?
 
 ### B. Priority and invention, 2012–2015
-5. The 2012 whitepaper and the 2013 Exodus launch: dates,
+5. *(Answered in first pass — `findings/2026-12-14-origins.md`, with corrected wordings.)* The 2012 whitepaper and the 2013 Exodus launch: dates,
    terms, and contemporaneous coverage; the "first ICO"
    attribution in later scholarship and regulatory history.
 6. What the protocol shipped, and when: issuance, crowdsales,
@@ -30,7 +30,7 @@ from AI agents; the standard is the same for both.
    repositories, or interviews. Documented links only.
 
 ### C. Scale, in the record
-8. USDT on this protocol: issuance, peak use, exchange adoption,
+8. *(Answered in first pass — `findings/2026-12-14-usdt-on-omni.md`.)* USDT on this protocol: issuance, peak use, exchange adoption,
    and the timeline and stated reasons for its later migration
    to other chains.
 9. Other significant uses (for example the 2014 MaidSafeCoin
@@ -39,7 +39,7 @@ from AI agents; the standard is the same for both.
     industry histories of tokenisation.
 
 ### D. Structure, compared honestly
-11. Trust models, compared on evidence: this protocol against
+11. *(First pass filed — `findings/2026-12-14-structure-and-the-bar.md`; measured cost/privacy comparison still open.)* Trust models, compared on evidence: this protocol against
     custodial stablecoins, bridged assets, federated models,
     Lightning, and later Bitcoin token systems. In each, who
     can freeze, censor, or lose the asset?

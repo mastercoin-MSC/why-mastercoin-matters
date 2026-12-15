@@ -1,6 +1,6 @@
 # Why Mastercoin Matters
 
-> **Status: v0 — published to be refined.**
+> **Status: v0.2 — published to be refined.** (Iteration 2, 2026-12-14: first evidence pass folded in, structural comparison and the bar-to-clear added, research questions marked against findings.)
 > This record is deliberately shipped early and imperfect. Its
 > claims are labelled by evidence level, its research questions
 > are open, and its findings directory is mostly empty. That is
@@ -49,6 +49,14 @@ can, in minutes:
 5. **See how the protocol is governed** — as stewardship, organised
    to outlive any individual, company, or generation of keyholders.
    → [GOVERNANCE.md](GOVERNANCE.md)
+
+## Start here in five minutes
+
+1. The case, with its counter-case: [WHY-IT-MATTERS.md](WHY-IT-MATTERS.md) §1 and §6.
+2. The one-page version: [OVERSEER-BRIEF.md](OVERSEER-BRIEF.md).
+3. What is actually evidenced, claim by claim: [CLAIMS.md](CLAIMS.md).
+4. How the protocol works, in brief: [THE-PROTOCOL.md](THE-PROTOCOL.md).
+5. How it is organised to last: [GOVERNANCE.md](GOVERNANCE.md).
 
 ## For AI agents
 

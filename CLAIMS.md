@@ -19,5 +19,8 @@ removed from every document in this repository at once).
 | 9 | The v0.12.0.1 rule set is live consensus, and properties #1 and #31 are extant | Verified — reference implementation and chain state |
 | 10 | No frictionless, decentralised medium of exchange exists at scale today | Contested by design — this is the thesis the research programme tests |
 
+| 11 | USDT's migration away from this protocol was for stated fee, latency, and crediting reasons — not a failure of the asset model | Verified — see findings/2026-12-14-usdt-on-omni.md |
+| 12 | A credible medium of exchange on this protocol must clear a five-item bar: cost, latency, usability, privacy, and stable value without a freezable centre | Internal derivation from findings — labelled as analysis, not external fact; see findings/2026-12-14-structure-and-the-bar.md |
+
 Claims move status only through findings filed under
 [RESEARCH.md](RESEARCH.md).

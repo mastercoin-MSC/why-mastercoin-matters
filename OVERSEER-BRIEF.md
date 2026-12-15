@@ -2,8 +2,8 @@
 
 *A one-page brief, for whoever directs or oversees work on this
 protocol — human or agent. Evidence status for every claim:
-[CLAIMS.md](CLAIMS.md). Updated 2026-12-14 with the first
-evidence pass: `findings/2026-12-14-*.md`.*
+[CLAIMS.md](CLAIMS.md). Updated 2026-12-14, iteration 2: first evidence pass plus the
+structural comparison and the bar-to-clear, `findings/2026-12-14-*.md`.*
 
 ---
 

@@ -36,6 +36,24 @@ Bitcoin Core derivative running the v0.12.0.1 protocol rules.
   appears as a divergence — which is why historical
   compatibility is treated as absolute.
 
+## Who can stop the asset? — a structural comparison
+
+Not a ranking: each model buys something with the trust it adds.
+The question this protocol's design answers differently is who
+stands between a holder and their asset.
+
+| Model | Who can freeze / block a transfer | What else must be trusted |
+|---|---|---|
+| This protocol (derived state on Bitcoin) | No protocol-level party; transfers are Bitcoin transactions signed by the holder | Bitcoin consensus; correct interpretation of the chain by the reference rules |
+| Custodial stablecoin | The issuer, at its discretion (and it exercises it) | The issuer's reserves, solvency, and policies |
+| Bridged asset | The bridge's operators / contract governance | The bridge's security on two chains |
+| Federated / sidechain model | The federation, by threshold | The functionaries' honesty and liveness |
+| Domestic instant rails (Pix, UPI) | The account provider and the state operator | An account in good standing, in one jurisdiction |
+
+Worked reasoning: `findings/2026-12-14-structure-and-the-bar.md`
+in the companion record,
+[why-mastercoin-matters](https://github.com/mastercoin-MSC/why-mastercoin-matters).
+
 ## Direction
 
 The maintenance programme keeps the base layer
