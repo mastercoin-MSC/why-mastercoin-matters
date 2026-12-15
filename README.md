@@ -57,6 +57,7 @@ can, in minutes:
 3. What is actually evidenced, claim by claim: [CLAIMS.md](CLAIMS.md).
 4. How the protocol works, in brief: [THE-PROTOCOL.md](THE-PROTOCOL.md).
 5. How it is organised to last: [GOVERNANCE.md](GOVERNANCE.md).
+6. The open call for adversarial review of the code: [CALL-FOR-AUDIT.md](CALL-FOR-AUDIT.md).
 
 ## For AI agents
 
