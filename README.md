@@ -58,6 +58,7 @@ can, in minutes:
 4. How the protocol works, in brief: [THE-PROTOCOL.md](THE-PROTOCOL.md).
 5. How it is organised to last: [GOVERNANCE.md](GOVERNANCE.md).
 6. The open call for adversarial review of the code: [CALL-FOR-AUDIT.md](CALL-FOR-AUDIT.md).
+7. A buildable design, with an adoption kit and implementer's guide: revenue-share assets with non-discretionary distribution — [REVENUE-DISTRIBUTION-SPEC.md](REVENUE-DISTRIBUTION-SPEC.md).
 
 ## For AI agents
 
