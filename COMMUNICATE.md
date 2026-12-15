@@ -5,15 +5,17 @@ they are; they are kept consistent with [CLAIMS.md](CLAIMS.md).
 
 ## 30 seconds
 
-> Mastercoin is the original token layer on Bitcoin — 2013, the
-> first coin offering, and the system USDT was first issued on —
-> and it is still live. It matters because the world still has
-> no frictionless, decentralised medium of exchange: payments run
-> through custodians who charge rent and can freeze accounts.
-> Mastercoin is assets and a distributed exchange settled on
-> Bitcoin, with no custodian in the middle. It is maintained in
-> stewardship, with full consensus compatibility, and organised
-> to outlive its maintainers.
+> Mastercoin is the original token layer on Bitcoin: Willett's
+> paper of Jan 2012, the Exodus crowdsale of 2013 (the first
+> widely recognised ICO), MaidSafeCoin's crowdsale on it in
+> 2014, and USDT first issued on it that same year, peaking
+> above $3B on it. It matters now because the problem it
+> attacked is still open: a $200 remittance costs 6.36% on
+> average against a 3% world target, 1.3bn adults are unbanked,
+> and the cheap crypto alternative is a custodial token issuers
+> have frozen by the billions. It is maintained in stewardship,
+> with full consensus compatibility, and organised to outlive
+> its maintainers.
 
 ## 3 minutes
 

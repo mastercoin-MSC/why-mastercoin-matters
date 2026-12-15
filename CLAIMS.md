@@ -8,13 +8,13 @@ removed from every document in this repository at once).
 
 | # | Claim | Status |
 |---|---|---|
-| 1 | The Exodus launch (August 2013) was the first initial coin offering, and the first token issuance on Bitcoin | Supported — primary filing in progress |
-| 2 | The protocol's whitepaper was published in January 2012 | Supported — primary filing in progress |
-| 3 | USDT was first issued on this protocol, as property #31, in 2014 | Supported — primary filing in progress |
-| 4 | The protocol shipped a distributed exchange and crowdsale issuance before comparable later systems | Unverified |
-| 5 | The 2014 MaidSafeCoin crowdsale was conducted on this protocol | Supported — primary filing in progress |
-| 6 | The global average cost of a remittance remains roughly 6% (World Bank) | Unverified — current-quarter figure to be filed |
-| 7 | Custodial stablecoin issuers can, and do, freeze addresses | Supported — policies and events to be filed |
+| 1 | The Exodus launch (August 2013) was the first widely recognised initial coin offering, and the first public token crowdsale of the modern type on Bitcoin | Verified — institutional histories filed, see findings/2026-12-14-origins.md |
+| 2 | The protocol's whitepaper was published in January 2012 (6 Jan 2012) | Verified — see findings/2026-12-14-origins.md |
+| 3 | USDT was first issued on this protocol, as property #31, on 6 Oct 2014, and peaked above $3B on it in mid-2018 | Verified — see findings/2026-12-14-usdt-on-omni.md |
+| 4 | The protocol shipped property issuance, crowdsale issuance, and distributed-exchange functionality in 2014, before ERC-20 (proposed Nov 2015); near-contemporaries existed and no "only" claim is made | Supported — see findings/2026-12-14-origins.md |
+| 5 | The 2014 MaidSafeCoin crowdsale was conducted on this protocol (22 Apr 2014; ~$5.5m realisable, not the $6–7m headline) | Supported — see findings/2026-12-14-origins.md |
+| 6 | The global average cost of sending $200 remains 6.36% (World Bank, Q3 2025), against a 3%-by-2030 target; 1.3bn adults are unbanked (Findex 2025) | Verified — see findings/2026-12-14-the-gap-today.md |
+| 7 | Custodial stablecoin issuers can, and do, freeze addresses — Tether's terms reserve freezing at its sole discretion; it reports >$4.4bn frozen | Verified — see findings/2026-12-14-the-gap-today.md |
 | 8 | Transfers on this protocol require no custodian, bridge, or separate validator set | Verified — by the protocol's design as implemented |
 | 9 | The v0.12.0.1 rule set is live consensus, and properties #1 and #31 are extant | Verified — reference implementation and chain state |
 | 10 | No frictionless, decentralised medium of exchange exists at scale today | Contested by design — this is the thesis the research programme tests |

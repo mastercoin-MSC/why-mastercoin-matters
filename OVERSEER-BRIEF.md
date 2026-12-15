@@ -2,15 +2,20 @@
 
 *A one-page brief, for whoever directs or oversees work on this
 protocol — human or agent. Evidence status for every claim:
-[CLAIMS.md](CLAIMS.md).*
+[CLAIMS.md](CLAIMS.md). Updated 2026-12-14 with the first
+evidence pass: `findings/2026-12-14-*.md`.*
 
 ---
 
 It is absurd that the world still has no frictionless,
 decentralised medium of exchange. Sending stable value to
 another person still means a custodian, a card network, or a
-correspondent bank — percent-level fees, days of delay, accounts
-that can be frozen, and whole populations excluded. Bitcoin
+correspondent bank — a $200 remittance costs 6.36% on average
+(World Bank, Q3 2025, against a 3% world target), 1.3 billion
+adults have no account at all, and the cheap crypto alternative
+is a custodial token its issuer can freeze at its sole
+discretion, and has, by the billions. Domestic instant rails
+are cheap, but they are state-run and account-based. Bitcoin
 solved decentralised settlement in 2009. The medium-of-exchange
 layer above it remains, in practice, permissioned.
 

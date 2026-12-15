@@ -17,15 +17,23 @@ exclude whole countries.
 
 A frictionless, decentralised medium of exchange is not one
 use-case among many. It is the original promise of this field —
-and it is still unmet. That gap is the importance. Everything
-below explains why Mastercoin, specifically, is a serious answer
-to it.
+and it is still unmet. The measured version, from the first
+evidence pass (see `findings/2026-12-14-the-gap-today.md`):
+sending $200 across borders costs **6.36% on average** (World
+Bank, Q3 2025), more than double the world's own 3%-by-2030
+target, and **1.3 billion adults have no account at all**. The
+cheap alternatives that do exist are domestic and state-run, or
+custodial tokens a single issuer can freeze. Scoped to that —
+*no widely used, frictionless, decentralised medium of exchange
+exists* — the claim stands. That gap is the importance.
+Everything below explains why Mastercoin, specifically, is a
+serious answer to it.
 
 ## 2. It was first
 
-Mastercoin (J.R. Willett; whitepaper 2012; Exodus launch August
-2013) was the first token protocol on Bitcoin and the first
-initial coin offering. It established design patterns the field
+Mastercoin (J.R. Willett; whitepaper 6 Jan 2012; Exodus launch
+August 2013) was the first token protocol on Bitcoin and its
+Exodus the first widely recognised initial coin offering. It established design patterns the field
 still uses: user-issued assets on a base chain, crowdsale
 issuance, managed properties, and a distributed exchange.
 Later token systems — on Bitcoin and on other chains — developed
@@ -38,8 +46,12 @@ launch can manufacture.
 ## 3. It carried real value, at world scale
 
 USDT — which became the world's dominant stablecoin — was first
-issued on Mastercoin (as Omni, property #31, in 2014) and traded
-on its distributed exchange. Stable value on Bitcoin, without a
+issued on Mastercoin (as Omni, property #31, on 6 Oct 2014),
+traded on its distributed exchange, and peaked above $3B on this
+protocol in mid-2018, as its sole rail for more than three years.
+It later migrated to other chains for stated fee and latency
+reasons — the bar any revival of this medium of exchange has to
+clear, named by the protocol's own history. Stable value on Bitcoin, without a
 new chain and without a custodian operating the transfer rail,
 is therefore not a theory. It operated, and at scale.
 

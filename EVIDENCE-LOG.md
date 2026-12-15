@@ -5,4 +5,6 @@ detail lives in the finding file; this log is the index.
 
 | Date | Finding | Claim(s) | Level |
 |---|---|---|---|
-| — | *No external findings filed yet. The internal, code- and chain-based facts are documented in the reference implementation: [mastercoin-MSC/mastercoin-core](https://github.com/mastercoin-MSC/mastercoin-core).* | — | — |
+| 2026-12-14 | [The gap today](findings/2026-12-14-the-gap-today.md) — 6.36% average remittance cost, 1.3bn unbanked, freezable custodial alternatives, counter-case filed | 6, 7, 10 | Verified |
+| 2026-12-14 | [USDT on Omni](findings/2026-12-14-usdt-on-omni.md) — first issued 6 Oct 2014 (#31), peaked >$3B, migration reasons stated at the time | 3, 7 | Verified |
+| 2026-12-14 | [Origins](findings/2026-12-14-origins.md) — whitepaper 6 Jan 2012, Exodus 2013 (amount as a range), MaidSafeCoin 2014 ($5.5m realisable) | 1, 2, 4, 5 | Verified / Supported |
