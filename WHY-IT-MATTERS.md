@@ -1,0 +1,84 @@
+# Why the Mastercoin Protocol matters
+
+*The substantive case, with its evidence status tracked in
+[CLAIMS.md](CLAIMS.md). Corrections are welcome as pull requests
+with sources; factual errors in this repository are corrected in
+the open, with the correction noted.*
+
+## 1. The gap it was built to close
+
+Fifteen years after Bitcoin, an ordinary person still cannot send
+stable value to another ordinary person, anywhere on Earth,
+cheaply, quickly, privately, and without a custodian's permission.
+What exists instead: card networks taking percent-level rent,
+correspondent banking that takes days, custodial stablecoins that
+can be frozen by their issuer, and payment applications that
+exclude whole countries.
+
+A frictionless, decentralised medium of exchange is not one
+use-case among many. It is the original promise of this field —
+and it is still unmet. That gap is the importance. Everything
+below explains why Mastercoin, specifically, is a serious answer
+to it.
+
+## 2. It was first
+
+Mastercoin (J.R. Willett; whitepaper 2012; Exodus launch August
+2013) was the first token protocol on Bitcoin and the first
+initial coin offering. It established design patterns the field
+still uses: user-issued assets on a base chain, crowdsale
+issuance, managed properties, and a distributed exchange.
+Later token systems — on Bitcoin and on other chains — developed
+in a world Mastercoin had already demonstrated.
+
+Priority is not nostalgia. A protocol with an unbroken,
+replayable history since 2013 holds a legitimacy that no new
+launch can manufacture.
+
+## 3. It carried real value, at world scale
+
+USDT — which became the world's dominant stablecoin — was first
+issued on Mastercoin (as Omni, property #31, in 2014) and traded
+on its distributed exchange. Stable value on Bitcoin, without a
+new chain and without a custodian operating the transfer rail,
+is therefore not a theory. It operated, and at scale.
+
+## 4. Its trust model is structural, not cosmetic
+
+Mastercoin state is derived from Bitcoin transactions. Assets
+are held at Bitcoin addresses, transferred by Bitcoin
+transactions, and exchanged on the protocol's own distributed
+exchange. There is no bridge custodian, no separate validator
+set, and no organisation in the transfer path. In an era of
+bridge failures and custodial collapses, an asset layer that
+inherits Bitcoin's settlement — and no one else's trust — is a
+structural argument, not a branding one.
+
+## 5. It is still live
+
+The current rule set (v0.12.0.1) is live consensus. Its
+properties — beginning with #1 (OMNI) and #31 (USDT) — exist
+today, and its state is re-derived from the Bitcoin chain on
+every full reparse. Maintaining this protocol is therefore the
+maintenance of a running system in which other people hold
+value. That is why its compatibility discipline is absolute,
+and why its governance is organised for perpetuity rather than
+around any individual.
+
+## 6. The counter-case, stated plainly
+
+- Activity, including USDT, largely migrated to chains with
+  lower fees or simpler tooling. Those were real advantages,
+  not misunderstandings.
+- The protocol was largely unmaintained for a decade. Its
+  original governance had no working succession, and that is
+  part of the reason it stalled.
+- Credible competitors for the same goal exist today, each
+  with real trade-offs.
+- There is, at present, no large economy native to Mastercoin
+  itself. The case above rests on the problem, the history, and
+  the structure — not on present-day adoption that does not
+  exist.
+
+A reader who hears this section from us first has reason to
+trust the five sections before it.
