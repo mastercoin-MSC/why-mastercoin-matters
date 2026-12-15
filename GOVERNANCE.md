@@ -78,10 +78,11 @@ vectors, and the public evidence record in the companion
 repository, [why-mastercoin-matters](https://github.com/mastercoin-MSC/why-mastercoin-matters).
 As of December 2026 the evidence record is published and the
 specification suite is in the reference repository; a formal
-`GOVERNANCE.md` / `MAINTAINERS.md` pair in the reference
-repository itself has been discussed and **not yet filed** —
-that gap is recorded here rather than smoothed over, and closing
-it is the next governance step.
+`GOVERNANCE.md` / `MAINTAINERS.md` pair for the reference
+repository itself is filed as
+[mastercoin-core PR #296](https://github.com/mastercoin-MSC/mastercoin-core/pull/296)
+and awaits the lead maintainer's review — until it merges, this
+document remains the published statement of the principles.
 
 ## What this rules out
 
