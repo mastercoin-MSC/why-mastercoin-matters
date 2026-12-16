@@ -110,3 +110,23 @@ by default; and **stable value without a freezable centre** —
 the last of these still an open design problem, and described
 as one. A version of this protocol that does not clear that bar
 does not answer §1, whatever else it achieves.
+
+On cost, the worked comparison (claim 13, filed in
+`findings/2026-12-16-transfer-cost.md`): a Mastercoin transfer
+costs the Bitcoin fee for one compact transaction — a few
+hundred satoshis in a quiet fee market, well under a cent to a
+few cents — where the same transfer as an ERC-20 token transfer
+on Ethereum L1, at roughly 50–65k gas, typically costs dollars.
+The difference is structural: Mastercoin consumes only Bitcoin
+block space, with validation as local re-computation by every
+node, and no gas-metered execution or on-chain state rent to
+pay for. The caveats travel with the claim: in Bitcoin
+fee-market congestion — the 2023–24 inscription spikes are the
+recent example — that advantage narrows or disappears;
+Ethereum L2s are cheaper still in quiet times, but settle on
+separate chains under bridges and sequencers; and Mastercoin
+offers no general-purpose computation, so the saving exists
+because the layer does less, deterministically. The dollar
+figures are illustrative at typical fee conditions, not
+guarantees — and against the 6.36% intermediary average in §1,
+the chain fee was never the large part of the cost anyway.
