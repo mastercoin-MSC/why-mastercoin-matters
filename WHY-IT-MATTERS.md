@@ -130,3 +130,13 @@ because the layer does less, deterministically. The dollar
 figures are illustrative at typical fee conditions, not
 guarantees — and against the 6.36% intermediary average in §1,
 the chain fee was never the large part of the cost anyway.
+
+## 8. On MSC, plainly
+
+The protocol takes no position on MSC's price and promises
+nothing to holders. If MSC is to matter beyond provenance, it
+will be because it circulated — held and used by many people
+for their own reasons — the way Bitcoin itself first became
+real by being spent. Any distribution by the project's
+stewards would be a gift in the plain sense: no toll, no
+pitch, no promised return.
