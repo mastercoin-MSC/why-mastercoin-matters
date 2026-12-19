@@ -6,7 +6,11 @@ help build it.
 
 - **No tolls.** The protocol charges nothing and requires
   nothing — not its own token, not anyone's approval. Where a
-  cost exists, it is Bitcoin's fee, paid to miners.
+  cost exists, it is Bitcoin's fee, paid to miners. One legacy
+  exception is still live: the 2013 Send-To-Owners rule burns
+  a willet of MSC per recipient, the one place a sender must
+  still hold MSC. It ends when the STOV1 change ships and
+  activates.
 - **Nothing promised.** We make no claims about price and no
   promises to holders. What we publish is what is true,
   including the parts that are unfinished or wrong — errata
@@ -25,6 +29,9 @@ help build it.
 - **Stewardship, not ownership.** Maintainers keep the
   protocol; they do not rule it. The exit is guaranteed, the
   record is public, and anyone may leave, fork, or disagree.
+
+The same statement lives in the core repository's
+[CONTRIBUTING.md](https://github.com/mastercoin-MSC/mastercoin-core/blob/main/CONTRIBUTING.md#the-culture).
 
 Set down 18 Dec 2026, in the project's own words as they were
 spoken while the revival's first milestones were being built.
