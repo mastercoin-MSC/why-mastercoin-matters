@@ -81,6 +81,19 @@ the verification standard, and the red lines in agent-facing form.
   that are not yet activated, as live. Every claim here is labelled
   with the state it is actually in.
 
+## Community
+
+The official Mastercoin Discord is
+[discord.gg/MDj3gHpMA9](https://discord.gg/MDj3gHpMA9) — a permanent
+invite (never expires, unlimited uses) that lands in `#general`:
+
+- **`#announcements`** — releases, live Signet/mainnet milestones,
+  security advisories (read-only)
+- **`#general`** — introductions, protocol discussion, community Q&A
+- **`#engineering`** — Mastercoin Core, Plonky3 STARK shielded transfers,
+  MCQR post-quantum signatures, trustless swaps, MCP & wallet tooling
+- **`#contributors`** — onboarding, `good first issue` help, PR reviews
+
 ## Stewardship
 
 Mastercoin was invented by J.R. Willett. The protocol is currently
